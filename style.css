@@ -1,0 +1,43 @@
+body {
+  background: #f7f6f0;
+  color: #172621;
+  font: 18px/1.6 system-ui;
+  margin: 0 auto;
+  padding: 5vh 6vw;
+  max-width: 740px;
+}
+header,
+footer {
+  padding: 1.4rem 0;
+  border-bottom: 1px solid #b6c1b6;
+  font-weight: 650;
+}
+header:before {
+  content: "///";
+  font: bold 28px monospace;
+  color: #df471e;
+  margin-right: 14px;
+}
+h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  margin: 1em 0 0.55em;
+}
+h2 {
+  font-size: 23px;
+  margin: 1.7em 0 0.2em;
+}
+p {
+  margin: 0.6em 0;
+}
+a {
+  color: #12634d;
+  text-underline-offset: 4px;
+}
+footer {
+  margin-top: 3em;
+  border-top: 1px solid #b6c1b6;
+  border-bottom: 0;
+  font-size: 15px;
+}
